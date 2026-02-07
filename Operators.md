@@ -14,6 +14,7 @@ with [Troubleshooting Matrix](Troubleshooting).
 - [Access policy split](Operators-Access-Policy-Split)
 - [Incident response](Operators-Incident-Response)
 - [Rollback of Worker/share configuration](Operators-Rollback-Worker-Share)
+- [Rollback of CLI release](./rollback-cli-release.md)
 - [Security gates remediation](Operators-Security-Gates-Remediation)
 
 ## Baseline prerequisites
