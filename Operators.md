@@ -1,0 +1,27 @@
+# Operator Runbooks
+
+This section contains operator-facing procedures for R2-Explorer sharing
+operations.
+
+For share mode architecture and end-user behavior, see [Sharing](Sharing).
+For first-line triage across auth/sync/restic/multipart/token failures, start
+with [Troubleshooting Matrix](Troubleshooting).
+
+## Runbooks
+
+- [Key rotation](Operators-Key-Rotation)
+- [Readonly maintenance windows](Operators-Readonly-Maintenance)
+- [Access policy split](Operators-Access-Policy-Split)
+- [Incident response](Operators-Incident-Response)
+- [Rollback of Worker/share configuration](Operators-Rollback-Worker-Share)
+- [Security gates remediation](Operators-Security-Gates-Remediation)
+
+## Baseline prerequisites
+
+- `wrangler` authenticated for the target account.
+- Worker environment variables and KV bindings configured:
+  - `R2E_SHARES_KV`
+  - `R2E_KEYS_KV`
+  - `R2E_READONLY`
+- `r2` CLI available for Worker share lifecycle checks.
+- Access to the deployment target for `https://files.example.com`.
