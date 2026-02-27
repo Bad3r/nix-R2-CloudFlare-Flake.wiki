@@ -13,6 +13,7 @@ with [Troubleshooting Matrix](Troubleshooting).
 - [Readonly maintenance windows](Operators-Readonly-Maintenance)
 - [Access policy split](Operators-Access-Policy-Split)
 - [Incident response](Operators-Incident-Response)
+- [Web CSP and analytics](./web-csp-analytics.md)
 - [Rollback of Worker/share configuration](Operators-Rollback-Worker-Share)
 - [Rollback of CLI release](./rollback-cli-release.md)
 - [Security gates remediation](Operators-Security-Gates-Remediation)
