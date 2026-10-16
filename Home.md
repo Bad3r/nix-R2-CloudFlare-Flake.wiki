@@ -20,7 +20,9 @@
   - [Access Policy Split](Operators-Access-Policy-Split)
   - [Incident Response](Operators-Incident-Response)
   - [Rollback Worker/Share](Operators-Rollback-Worker-Share)
+  - [Rollback CLI Release](Operators-Rollback-Cli-Release)
   - [Security Gates Remediation](Operators-Security-Gates-Remediation)
+  - [Web CSP/Analytics](Operators-Web-Csp-Analytics)
 
 ## Option Reference
 

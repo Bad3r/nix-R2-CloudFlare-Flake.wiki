@@ -13,9 +13,9 @@ with [Troubleshooting Matrix](Troubleshooting).
 - [Access service token rotation](Operators-Key-Rotation)
 - [Readonly maintenance windows](Operators-Readonly-Maintenance)
 - [Incident response](Operators-Incident-Response)
-- [Web CSP and analytics](./web-csp-analytics.md)
+- [Web CSP and analytics](Operators-Web-Csp-Analytics)
 - [Rollback of Worker/share configuration](Operators-Rollback-Worker-Share)
-- [Rollback of CLI release](./rollback-cli-release.md)
+- [Rollback of CLI release](Operators-Rollback-Cli-Release)
 - [Security gates remediation](Operators-Security-Gates-Remediation)
 
 ## Baseline prerequisites

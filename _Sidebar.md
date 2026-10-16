@@ -17,8 +17,10 @@
 - [Incident Response Runbook](Operators-Incident-Response)
 - [Access Service Token Rotation Runbook](Operators-Key-Rotation)
 - [Readonly Maintenance Runbook](Operators-Readonly-Maintenance)
+- [CLI Release Rollback Runbook](Operators-Rollback-Cli-Release)
 - [Worker/Share Rollback Runbook](Operators-Rollback-Worker-Share)
 - [Security Gates Remediation](Operators-Security-Gates-Remediation)
+- [Web CSP + Analytics Runbook](Operators-Web-Csp-Analytics)
 
 **Option Reference**
 
